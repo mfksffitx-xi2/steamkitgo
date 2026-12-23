@@ -1,15 +1,7 @@
 # steamkitgo
 
-SteamKitGo V38.2 公开分发包（直接启动 + 后台注入 + R010 按需下发）。
+SteamKitGo V38.3. Removes synthetic owned/purchase display hooks. The installer now includes the generic R010 on-demand watcher; the agent remains out of the public ZIP and is fetched only after activation through a short-lived signed URL.
 
-- installer: `激活助手V38.2.exe` (3.0.8.2)
-- runtime: `steams.zip` 3,447,828 bytes, SHA-256 `d9620b168c10c5fc071b57c058c77e3b8d559692a7637eb1da9682b32a6539a2`
-- launcher: `skg_v35_launcher.exe` 180,736 bytes, SHA-256 `d935b27b257752801ccda7477fd8fa841464d5c5e84b185d0a766aa636d72dd7`
-- The public ZIP contains no `skg_r010_agent.exe`. The R010 agent is fetched after a successful activation through a short-lived signed URL from the API.
-
-Entry:
-
-```powershell
-irm steamkitgo.com | iex
-irm 8.154.20.167 | iex
-```
+- installer: `激活助手V38.3.exe` (3.0.8.3)
+- runtime: `steams.zip` 3,447,146 bytes, SHA-256 `d124fbe2efcc818d24f40320194bf29126681f7d02b64d9196c99b6ec4f2d5c2`
+- router: 884,224 bytes, SHA-256 `e2ef9aa65e3bb15d29c5659ddfaff728a1c2b33ac5fc82da5c92af8fe31d0d84`
