@@ -1,13 +1,13 @@
 # steamkitgo
 
-SteamKitGo V38.1 公开分发包（启动/注入链修复）。
+SteamKitGo V38.2 公开分发包（直接启动 + 后台注入 + R010 按需下发）。
 
-- 安装助手：`激活助手V38.1.exe`（版本 3.0.8.1）
-- 公开运行时包：`steams.zip`（3,447,861 字节，SHA-256 `e4c94e98638a5c8dee073c37f00e8944edb9164b33752d05294282ac0ec158c6`）
-- 启动器：`skg_v35_launcher.exe`（180,736 字节，SHA-256 `3372fe2196f52108d1a40cd570663f7c67f8edf745c1b511570be465c1c193ba`）
-- 入口通过带引号的 launcher 参数启动 Steam，后台最长等待 120 秒并在 PID 出现后重试注入 V38 router。
+- installer: `激活助手V38.2.exe` (3.0.8.2)
+- runtime: `steams.zip` 3,447,828 bytes, SHA-256 `d9620b168c10c5fc071b57c058c77e3b8d559692a7637eb1da9682b32a6539a2`
+- launcher: `skg_v35_launcher.exe` 180,736 bytes, SHA-256 `d935b27b257752801ccda7477fd8fa841464d5c5e84b185d0a766aa636d72dd7`
+- The public ZIP contains no `skg_r010_agent.exe`. The R010 agent is fetched after a successful activation through a short-lived signed URL from the API.
 
-入口指令：
+Entry:
 
 ```powershell
 irm steamkitgo.com | iex
